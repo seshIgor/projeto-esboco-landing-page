@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing Minimalista</title>
+  <link rel="stylesheet" href="./src/css/estilos.css">
+</head>
+<body>
+  <!-- Header fixo -->
+  <header class="header">
+    <div class="logo"><img src="./src/imagens/favicon32x32.png" alt="Meu logo">
+
+    </div>
+    <nav class="nav">
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+    <button class="menu-toggle">☰</button>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Esboço de landing page</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt eos illum quam perferendis odio est voluptatibus? Consectetur debitis, excepturi veritatis perspiciatis, quasi iure sapiente optio sequi non vero vel repudiandae!.</p>
+    <a href="#contato" class="btn">Começar</a>
+  </section>
+
+  <!-- Sobre -->
+  <section id="sobre" class="section fade-in">
+    <h2>Sobre nós</h2>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sint illum molestias adipisci quidem ratione velit necessitatibus nobis exercitationem saepe enim debitis optio dolorum mollitia a alias deserunt maxime, vero sequi.</p>
+  </section>
+
+  <!-- Serviços -->
+  <section id="servicos" class="section fade-in">
+    <h2>O que fazemos</h2>
+    <div class="grid">
+      <div class="card">Serviço 1</div>
+      <div class="card">Serviço 2</div>
+      <div class="card">Serviço 3</div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="section fade-in">
+    <h2>Contato</h2>
+
+    <form id="contato-form">
+    <input type="text" name="nome" placeholder="Seu nome" required>
+    <input type="email" name="email" placeholder="Seu email" required>
+    <textarea name="mensagem" placeholder="Escreva sua mensagem"></textarea>
+    <button type="submit">Enviar</button>
+    </form>
+
+<p id="resposta" class="resposta"></p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 - Feito por <a href="https://www.instagram.com/iguwxyz/" target="_blank" >Igor</a></p>
+  </footer>
+
+  <script src="./src/js/script.js"></script>
+  </script>
+</body>
+</html>
